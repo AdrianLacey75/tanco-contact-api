@@ -1,0 +1,11 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "DATAVERSE_URL": "",
+    "DATAVERSE_CLIENT_ID": "",
+    "DATAVERSE_CLIENT_SECRET": "",
+    "DATAVERSE_TENANT_ID": ""
+  }
+}
