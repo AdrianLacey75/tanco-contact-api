@@ -36,7 +36,7 @@ const getMsalToken = async () => {
     },
   })
   const result = await msalClient.acquireTokenByClientCredential({
-    scopes: [`${process.env.DATAVERSE_URL}/.default`],
+    scopes: ['https://tanco.crm4.dynamics.com/.default'],
   })
   return result.accessToken
 }
