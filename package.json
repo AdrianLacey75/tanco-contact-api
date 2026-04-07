@@ -2,6 +2,7 @@
   "name": "tanco-contact-api",
   "version": "1.0.0",
   "type": "module",
+  "main": "contact.js",
   "scripts": {
     "start": "func start"
   },
